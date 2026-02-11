@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+Sitemap:http://tdasociety.org/sitemap.xml
+Sitemap:http://tdasociety.org/sitemap-1.xml
+Sitemap:http://tdasociety.org/sitemap-2.xml
+Sitemap:http://tdasociety.org/sitemap-3.xml
+Sitemap:http://tdasociety.org/sitemap-4.xml
+Sitemap:http://tdasociety.org/sitemap-5.xml
+Sitemap:http://tdasociety.org/sitemap-6.xml
+Sitemap:http://tdasociety.org/sitemap-7.xml
+Sitemap:http://tdasociety.org/sitemap-8.xml
+Sitemap:http://tdasociety.org/sitemap-9.xml
+Sitemap:http://tdasociety.org/sitemap-10.xml
+Sitemap:http://tdasociety.org/sitemap-11.xml
+Sitemap:http://tdasociety.org/sitemap-12.xml
+Sitemap:http://tdasociety.org/sitemap-13.xml
+Sitemap:http://tdasociety.org/sitemap-14.xml
+Sitemap:http://tdasociety.org/sitemap-15.xml
+Sitemap:http://tdasociety.org/sitemap-16.xml
+Sitemap:http://tdasociety.org/sitemap-17.xml
+Sitemap:http://tdasociety.org/sitemap-18.xml
+Sitemap:http://tdasociety.org/sitemap-19.xml
+Sitemap:http://tdasociety.org/sitemap-20.xml
+Sitemap:http://tdasociety.org/sitemap-21.xml

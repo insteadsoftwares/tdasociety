@@ -1,0 +1,16 @@
+[17-May-2024 23:36:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php on line 17
+[31-May-2024 13:00:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php on line 17
+[01-Jun-2024 13:20:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php on line 17
+[01-Dec-2025 11:18:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/insteads/tdasociety.org/wp-content/themes/twentytwentyone/index.php on line 17
